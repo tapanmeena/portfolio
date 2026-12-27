@@ -12,7 +12,7 @@ import { Search, X } from "@lucide/astro";
       <p class="sm-issue">
         <span class="sm-tag">grep</span>
         <span class="dl-sep">·</span>
-        <span>writing&nbsp;·&nbsp;projects</span>
+        <span>writing&nbsp;·&nbsp;projects&nbsp;·&nbsp;pages</span>
         <span class="dl-spacer"></span>
         <span class="sm-kbd-hint"><kbd>ESC</kbd>&nbsp;to close</span>
       </p>
@@ -44,6 +44,7 @@ import { Search, X } from "@lucide/astro";
         <button class="sm-chip active" data-filter="all" type="button">all</button>
         <button class="sm-chip" data-filter="blog" type="button">writing</button>
         <button class="sm-chip" data-filter="project" type="button">projects</button>
+        <button class="sm-chip" data-filter="page" type="button">pages</button>
       </div>
 
       <!-- Results -->
@@ -105,7 +106,7 @@ import { Search, X } from "@lucide/astro";
 
   let searchIndex: SearchItem[] | null = null;
   let fuse: Fuse<SearchItem> | null = null;
-  let currentFilter: "all" | "blog" | "project" = "all";
+  let currentFilter: "all" | "blog" | "project" | "page" = "all";
   let selectedIndex = -1;
   let debounceTimer: ReturnType<typeof setTimeout>;
 
@@ -212,7 +213,7 @@ import { Search, X } from "@lucide/astro";
     resultsList.innerHTML = results
       .map((result, i) => {
         const item = result.item;
-        const typeLabel = item.type === "blog" ? "writing" : "project";
+        const typeLabel = item.type === "blog" ? "writing" : item.type === "page" ? "page" : "project";
         const cat = item.category ? escapeHtml(item.category.toLowerCase()) : "";
         const desc = escapeHtml(item.description.slice(0, 160)) + (item.description.length > 160 ? "…" : "");
         const meta = getResultMeta(item);
@@ -304,7 +305,7 @@ import { Search, X } from "@lucide/astro";
     btn.addEventListener("click", () => {
       filterBtns.forEach((b) => b.classList.remove("active"));
       btn.classList.add("active");
-      currentFilter = (btn as HTMLElement).dataset.filter as "all" | "blog" | "project";
+      currentFilter = (btn as HTMLElement).dataset.filter as "all" | "blog" | "project" | "page";
       if (input.value.trim()) performSearch(input.value);
     });
   });
@@ -633,6 +634,9 @@ import { Search, X } from "@lucide/astro";
   }
   .sm-item-type-project {
     color: #10b981;
+  }
+  .sm-item-type-page {
+    color: #f59e0b;
   }
   .sm-item-cat {
     display: inline;

@@ -26,6 +26,15 @@ export const GET: APIRoute = async () => {
     ...publishedPosts.map(blogToSearchItem),
     ...publishedProjects.map(projectToSearchItem),
     ...tradingEntries.map(tradingToSearchItem),
+    {
+      type: "page",
+      slug: "2026-year-rewind",
+      title: "2026 Year Rewind",
+      description: "Tapan Meena’s 2026: First, Nanchaku, snow, trekking, international travel, favorites, and around 800,000 steps.",
+      url: "/life/rewind/2026",
+      tags: ["rewind", "2026", "life", "firsts", "favorites"],
+      category: "life",
+    },
   ];
 
   return new Response(JSON.stringify(searchIndex), {

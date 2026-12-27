@@ -1,0 +1,1535 @@
+---
+interface Props {
+  preview?: boolean;
+}
+
+const { preview = false } = Astro.props;
+
+const months = [
+  { label: "Jan", height: 35 },
+  { label: "Feb", height: 48 },
+  { label: "Mar", height: 29 },
+  { label: "Apr", height: 65 },
+  { label: "May", height: 48 },
+  { label: "Jun", height: 75 },
+  { label: "Jul", height: 57 },
+  { label: "Aug", height: 88 },
+  { label: "Sep", height: 68 },
+  { label: "Oct", height: 96 },
+  { label: "Nov", height: 78 },
+  { label: "Dec", height: 88 },
+];
+
+const stats = [
+  {
+    value: "~800K",
+    unit: "steps",
+    label: "total steps",
+    source: "2026 total · approximate",
+    tone: "gym",
+  },
+  {
+    value: "48",
+    unit: "sessions",
+    label: "iron moved",
+    source: "sample · openGym",
+    tone: "gym",
+    sample: true,
+  },
+  {
+    value: "72",
+    unit: "hours",
+    label: "pages turned",
+    source: "sample · Tome",
+    tone: "read",
+    sample: true,
+  },
+  {
+    value: "12",
+    unit: "books",
+    label: "finished",
+    source: "sample · Tome",
+    tone: "read",
+    sample: true,
+  },
+  {
+    value: "04",
+    unit: "projects",
+    label: "shipped",
+    source: "sample · workshop log",
+    tone: "work",
+    sample: true,
+  },
+];
+const visibleStats = stats.filter((stat) => preview || !stat.sample);
+
+const highlights = [
+  {
+    number: "01",
+    label: "01 / a first",
+    title: "Snow",
+    tone: "gym",
+  },
+  {
+    number: "02",
+    label: "02 / a first",
+    title: "Trekking",
+    tone: "read",
+  },
+];
+
+type Favorite = {
+  type: string;
+  title: string;
+  tone: string;
+  photo?: {
+    src: string;
+    alt: string;
+    fit?: "contain";
+    credit?: string;
+    creditUrl?: string;
+  };
+};
+
+const favorites: Favorite[] = [
+  {
+    type: "01 / food",
+    title: "Mandi",
+    tone: "read",
+    photo: {
+      src: "/images/rewind/mandi.jpg",
+      alt: "Chicken mandi served on a platter with rice",
+      credit:
+        "Illustrative photo: Kavali Chandrakanth KCK / Wikimedia Commons · CC0",
+      creditUrl:
+        "https://commons.wikimedia.org/wiki/File:Chicken_Mandi_At_Arabian_Mandi_Hyderabad.jpg",
+    },
+  },
+  {
+    type: "02 / movie",
+    title: "Dhurandhar 2",
+    tone: "work",
+    photo: {
+      src: "https://www.impawards.com/intl/india/2026/posters/dhurandhar_the_revenge.jpg",
+      alt: "Official theatrical poster for Dhurandhar: The Revenge",
+      fit: "contain",
+      credit: "Official poster · IMP Awards",
+      creditUrl:
+        "https://www.impawards.com/intl/india/2026/dhurandhar_the_revenge.html",
+    },
+  },
+  {
+    type: "03 / book",
+    title: "Lord of Mysteries",
+    tone: "read",
+    photo: {
+      src: "https://images.yenpress.com/imgs/9798855413779.jpg?w=408&h=612&type=books&v=20250505080701&s=e8f70ee08d17511e878a2f74eafe0aea",
+      alt: "Cover of Lord of Mysteries, Vol. 1: The Clown, Part I",
+      fit: "contain",
+      credit: "Cover: Yen Press · volume 1",
+      creditUrl:
+        "https://yenpress.com/titles/9798855413779-lord-of-mysteries-vol-1",
+    },
+  },
+  {
+    type: "04 / show",
+    title: "Beef",
+    tone: "gym",
+    photo: {
+      src: "https://dnm.nflximg.net/api/v6/s0XAg4q_jvYbSSbLvySyUsliNSg/AAAAQVw0aOEAPosyFCo2bUPpWETzF89jJ5Z6YonFclSHhghc3GzxPuAkE8zGwtE0JMpoKBSA79M73CU3X13jxR7JrriU8ZrEyKeHcO8zHwl2Y3vbu6RhKwjf29hFsMs--IM4fRNR_yesUL67Rw3zMpeZcBd_.jpg?r=2f8",
+      alt: "Steven Yeun in Beef",
+      credit: "Photo: Netflix · official trailer",
+      creditUrl: "https://www.netflix.com/tudum/videos/beef-season-1-trailer",
+    },
+  },
+  {
+    type: "05 / obsession",
+    title: "Tracking",
+    tone: "work",
+    photo: {
+      src: "/images/rewind/raspberry-pi-5.jpg",
+      alt: "A Raspberry Pi 5 single-board computer, representative of a self-hosting setup",
+      credit: "Illustrative photo: LeGeekLinux / Wikimedia Commons · CC0",
+      creditUrl: "https://commons.wikimedia.org/wiki/File:Raspberry-Pi_5.jpg",
+    },
+  },
+  {
+    type: "06 / memory",
+    title: "Snow",
+    tone: "gym",
+    photo: {
+      src: "/images/rewind/snow_tapan-card.jpg",
+      alt: "A person in a blue hoodie and jacket beside snow-covered trees",
+      credit: "Photo: Tapan Meena · view full photo",
+      creditUrl: "/images/rewind/snow_tapan.jpg",
+    },
+  },
+];
+
+const places = [
+  "Home ↔ Office",
+  "Kasol",
+  "Kheerganga",
+  "Sri Lanka",
+  "Jaipur",
+  "Andhra Pradesh",
+];
+
+const firsts = [
+  "Snow",
+  "Trekking",
+  "International travel",
+  "First resignation",
+];
+---
+
+<div class="rewind">
+  <a class="skip" href="#main">
+    Skip to the rewind
+  </a>
+
+  {preview && (
+    <header class="top">
+      <a class="wordmark" href="/">
+        <span>tm</span>
+        <i aria-hidden="true"></i>the workshop log
+      </a>
+      <div class="top-right">
+        <a href="/life">← life off-screen</a>
+        <button
+          id="rewind-theme"
+          type="button"
+          aria-label="Toggle dark mode"
+          aria-pressed="false"
+        >
+          <span aria-hidden="true">◐</span>
+          <span id="rewind-theme-label">lights on</span>
+        </button>
+      </div>
+    </header>
+  )}
+
+  <div id="main" role={preview ? "main" : undefined}>
+    <div class="dateline">
+      <span>
+        <b>field report</b> <i>/</i> life off-screen
+      </span>
+      {preview ? (
+        <span class="mock">
+          <i aria-hidden="true"></i> 2026 rewind · mockup; sample figures are
+          marked
+        </span>
+      ) : (
+        <a class="back-link" href="/life">
+          ← life off-screen
+        </a>
+      )}
+    </div>
+
+    <header class="hero">
+      <div class="hero-top">
+        <span>01 / the annual edition</span>
+        <span>
+          Hyderabad, India <i>·</i> IST
+        </span>
+      </div>
+      <div class="hero-main">
+        <div>
+          <p class="eyebrow">A little more than the numbers.</p>
+          <h1>
+            <span>
+              Year <em>Rewind.</em>
+            </span>
+            <strong>
+              2026<span>.</span>
+            </strong>
+          </h1>
+        </div>
+        <div class="hero-side">
+          <span class="hero-side-mark" aria-hidden="true">
+            ↳
+          </span>
+          <p>
+            Things built, pages turned, and the little moments that made the
+            year feel like mine.
+          </p>
+          <span class="hero-sign">
+            A personal ledger by <b>Tapan Meena</b>
+          </span>
+        </div>
+      </div>
+      <div class="hero-bottom">
+        <span>
+          January <i>—</i> December 2026
+        </span>
+        <span>
+          Not a highlight reel. <em>A field report.</em>
+        </span>
+      </div>
+    </header>
+
+    <nav class="jump" aria-label="On this page">
+      <span>in this edition</span>
+      <a href="#song">song of the year</a>
+      <a href="#numbers">01 / numbers</a>
+      <a href="#highlights">02 / highlights</a>
+      <a href="#media">03 / favorites</a>
+      <a href="#places">04 / places</a>
+      <a href="#firsts">05 / firsts</a>
+      {preview && <a href="#next">06 / what’s next</a>}
+    </nav>
+
+    <section class="intro" aria-labelledby="intro-title">
+      <p class="section-id">00 / the year in one word</p>
+      <div>
+        <h2 id="intro-title">
+          <em>First.</em>
+        </h2>
+        <p>The word I’d use to describe 2026.</p>
+        <aside class="song" id="song" aria-labelledby="song-title">
+          <div>
+            <p class="section-id">Song of the year</p>
+            <h3 id="song-title">Nanchaku</h3>
+            <p>Seedhe Maut ft. MC STAN</p>
+          </div>
+          <a
+            href="https://www.youtube.com/watch?v=3beb3HXqCms"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Watch on YouTube <span aria-hidden="true">↗</span>
+          </a>
+        </aside>
+      </div>
+    </section>
+
+    <section
+      class="numbers section"
+      id="numbers"
+      aria-labelledby="numbers-title"
+    >
+      <header class="section-head">
+        <div>
+          <p class="section-id">01 / the numbers</p>
+          <h2 id="numbers-title">
+            A year, <em>in a few figures.</em>
+          </h2>
+        </div>
+        <p>
+          {preview ? (
+            <>
+              Steps: supplied for 2026.
+              <br />
+              Other figures are illustrative only.
+            </>
+          ) : (
+            "A personal total, not a leaderboard."
+          )}
+        </p>
+      </header>
+
+      <dl class="stats" data-single={!preview ? "" : undefined}>
+        {visibleStats.map((stat) => (
+          <div class:list={["stat", stat.tone]}>
+            <dt>
+              <i aria-hidden="true" />
+              {stat.label}
+            </dt>
+            <dd>
+              <>
+                <strong>{stat.value}</strong>
+                <span>{stat.unit}</span>
+              </>
+            </dd>
+            <p>{stat.source}</p>
+          </div>
+        ))}
+      </dl>
+
+      {preview && (
+        <div class="rhythm">
+          <div>
+            <span class="section-id">The shape of a year</span>
+            <p>
+              Busy months, quiet months.
+              <br />
+              <em>Both count.</em>
+            </p>
+            <span class="sample-note">
+              Decorative sample rhythm; not tracked activity.
+            </span>
+          </div>
+          <div class="months" aria-hidden="true">
+            {months.map((month, index) => (
+              <div
+                class:list={[
+                  "month",
+                  { read: index % 3 === 1, work: index % 3 === 2 },
+                ]}
+              >
+                <div class="month-track">
+                  <span style={`--height:${month.height}%`} />
+                </div>
+                <span>{month.label}</span>
+              </div>
+            ))}
+          </div>
+        </div>
+      )}
+    </section>
+
+    <section
+      class="section highlights"
+      id="highlights"
+      aria-labelledby="highlights-title"
+    >
+      <header class="section-head">
+        <div>
+          <p class="section-id">02 / the highlights</p>
+          <h2 id="highlights-title">
+            What I’ll <em>remember.</em>
+          </h2>
+        </div>
+        <p>Two moments from 2026.</p>
+      </header>
+
+      <ol class="timeline">
+        {highlights.map((item) => (
+          <li>
+            <div class="timeline-date">
+              <>
+                <span>{item.number}</span>
+                <i aria-hidden="true" />
+              </>
+            </div>
+            <div>
+              <p class:list={["entry-label", item.tone]}>{item.label}</p>
+              <h3>{item.title}</h3>
+            </div>
+          </li>
+        ))}
+      </ol>
+    </section>
+
+    <section class="section media" id="media" aria-labelledby="media-title">
+      <header class="section-head">
+        <div>
+          <p class="section-id">03 / off-screen favorites</p>
+          <h2 id="media-title">
+            What stayed <em>with me.</em>
+          </h2>
+        </div>
+        <p>
+          Food, film, books, a show,
+          <br />
+          and one memory worth keeping.
+        </p>
+      </header>
+
+      <ol class="media-grid">
+        {favorites.map((item) => (
+          <li class:list={["media-card", item.tone]}>
+            <p class="entry-label">{item.type}</p>
+            <h3>{item.title}</h3>
+            {item.photo && (
+              <figure class="favorite-photo">
+                <img
+                  src={item.photo.src}
+                  alt={item.photo.alt}
+                  width="640"
+                  height="360"
+                  loading="lazy"
+                  decoding="async"
+                  referrerpolicy="no-referrer"
+                  style={
+                    item.photo.fit ? `object-fit:${item.photo.fit}` : undefined
+                  }
+                />
+                {item.photo.credit && (
+                  <figcaption>
+                    {item.photo.creditUrl ? (
+                      <a
+                        href={item.photo.creditUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        {item.photo.credit} <span aria-hidden="true">↗</span>
+                      </a>
+                    ) : (
+                      item.photo.credit
+                    )}
+                  </figcaption>
+                )}
+              </figure>
+            )}
+          </li>
+        ))}
+      </ol>
+    </section>
+
+    <section class="section places" id="places" aria-labelledby="places-title">
+      <header class="section-head">
+        <div>
+          <p class="section-id">04 / places I travelled to</p>
+          <h2 id="places-title">
+            Near, far, <em>and everywhere between.</em>
+          </h2>
+        </div>
+      </header>
+      <ol class="places-list">
+        {places.map((place, index) => (
+          <li>
+            <span aria-hidden="true">{String(index + 1).padStart(2, "0")}</span>
+            {place}
+          </li>
+        ))}
+      </ol>
+    </section>
+
+    <section class="section firsts" id="firsts" aria-labelledby="firsts-title">
+      <header class="section-head">
+        <div>
+          <p class="section-id">05 / the firsts</p>
+          <h2 id="firsts-title">
+            For the <em>first time.</em>
+          </h2>
+        </div>
+      </header>
+      <ol class="firsts-list">
+        {firsts.map((first, index) => (
+          <li>
+            <span aria-hidden="true">{String(index + 1).padStart(2, "0")}</span>
+            {first}
+          </li>
+        ))}
+      </ol>
+    </section>
+
+    {preview && (
+      <section class="section next" id="next" aria-labelledby="next-title">
+        <div>
+          <p class="section-id">06 / into the next one</p>
+          <h2 id="next-title">
+            What I’m <em>carrying forward.</em>
+          </h2>
+          <p>
+            One thing to keep. One thing to stop. One thing to try. No grand
+            reinvention required.
+          </p>
+        </div>
+        <dl>
+          <div>
+            <dt>
+              <span>01</span> keep
+            </dt>
+            <dd>Make more room for the things that feel like me.</dd>
+          </div>
+          <div>
+            <dt>
+              <span>02</span> stop
+            </dt>
+            <dd>Measuring every good thing by how much of it I did.</dd>
+          </div>
+          <div>
+            <dt>
+              <span>03</span> try
+            </dt>
+            <dd>Something I can be a beginner at again.</dd>
+          </div>
+        </dl>
+        <p class="sample-note">Sample intentions · replace with your own.</p>
+      </section>
+    )}
+
+    <footer class="footer">
+      <span>
+        <b>End of field report.</b> The live ledger keeps going.
+      </span>
+      <a href="/life">
+        Back to life off-screen <span aria-hidden="true">↗</span>
+      </a>
+    </footer>
+  </div>
+</div>
+
+<script>
+  const root = document.documentElement;
+  const button = document.querySelector<HTMLButtonElement>("#rewind-theme");
+  const label = document.querySelector<HTMLSpanElement>("#rewind-theme-label");
+  const preference = window.matchMedia("(prefers-color-scheme: dark)");
+
+  function updateTheme() {
+    const dark = root.dataset.theme
+      ? root.dataset.theme === "dark"
+      : preference.matches;
+    if (button) button.setAttribute("aria-pressed", String(dark));
+    if (label) label.textContent = dark ? "lights off" : "lights on";
+  }
+
+  if (button && label) {
+    button.addEventListener("click", () => {
+      const dark = root.dataset.theme
+        ? root.dataset.theme === "dark"
+        : preference.matches;
+      root.dataset.theme = dark ? "light" : "dark";
+      updateTheme();
+    });
+
+    preference.addEventListener("change", updateTheme);
+    updateTheme();
+  }
+</script>
+
+<style>
+  :global(html[data-preview="rewind"]),
+  :global(html:not([data-preview])) {
+    --rewind-bg: #fafafa;
+    --rewind-ink: #1a202c;
+    --rewind-muted: #526176;
+    --rewind-rule: #dce2e9;
+    --rewind-panel: #f0f3f6;
+    --rewind-gym: #087f5b;
+    --rewind-read: #925000;
+    --rewind-dot: #dce2e9;
+    background: var(--rewind-bg);
+    color: var(--rewind-ink);
+    color-scheme: light;
+    scroll-behavior: smooth;
+  }
+  :global(html[data-preview="rewind"][data-theme="dark"]),
+  :global(html.dark:not([data-preview])) {
+    --rewind-bg: #1a202c;
+    --rewind-ink: #e2e8f0;
+    --rewind-muted: #a0aec0;
+    --rewind-rule: #2d3748;
+    --rewind-panel: #202a39;
+    --rewind-gym: #34d399;
+    --rewind-read: #fbbf24;
+    --rewind-dot: #344156;
+    color-scheme: dark;
+  }
+  @media (prefers-color-scheme: dark) {
+    :global(html[data-preview="rewind"]:not([data-theme])) {
+      --rewind-bg: #1a202c;
+      --rewind-ink: #e2e8f0;
+      --rewind-muted: #a0aec0;
+      --rewind-rule: #2d3748;
+      --rewind-panel: #202a39;
+      --rewind-gym: #34d399;
+      --rewind-read: #fbbf24;
+      --rewind-dot: #344156;
+      color-scheme: dark;
+    }
+  }
+
+  .rewind {
+    --mono: ui-monospace, "SF Mono", Menlo, monospace;
+    --serif: "Merriweather", Georgia, serif;
+    max-width: 1080px;
+    min-height: 100vh;
+    margin: 0 auto;
+    padding: 0 28px 36px;
+    color: var(--rewind-ink);
+    font-family: "Inter", ui-sans-serif, system-ui, sans-serif;
+    font-size: 15px;
+    line-height: 1.6;
+  }
+  .rewind a {
+    color: inherit;
+    text-decoration: none;
+  }
+  .rewind a:hover {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+  .rewind a:focus-visible,
+  .rewind button:focus-visible {
+    outline: 2px solid var(--rewind-gym);
+    outline-offset: 4px;
+  }
+  .rewind ::selection {
+    background: var(--rewind-ink);
+    color: var(--rewind-bg);
+  }
+  .skip {
+    position: absolute;
+    top: 8px;
+    left: 8px;
+    padding: 8px;
+    transform: translateY(-180%);
+    z-index: 2;
+    background: var(--rewind-bg);
+  }
+  .skip:focus {
+    transform: none;
+  }
+  .top {
+    min-height: 72px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    border-bottom: 1px solid var(--rewind-rule);
+  }
+  .wordmark {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+  .wordmark > span {
+    font: 700 15px var(--mono);
+  }
+  .wordmark i {
+    height: 15px;
+    width: 1px;
+    background: var(--rewind-rule);
+  }
+  .top-right {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    font: 11px var(--mono);
+    color: var(--rewind-muted);
+  }
+  .top-right button {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 4px 0;
+    border: 0;
+    background: none;
+    color: var(--rewind-muted);
+    cursor: pointer;
+    white-space: nowrap;
+  }
+  .top-right button:hover {
+    color: var(--rewind-ink);
+  }
+  .top-right button > span:first-child {
+    color: var(--rewind-read);
+    font-size: 15px;
+  }
+  .dateline {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px 16px;
+    flex-wrap: wrap;
+    margin: 23px 0 10px;
+    color: var(--rewind-muted);
+    font: 10px/1.5 var(--mono);
+    letter-spacing: 0.045em;
+  }
+  .dateline b {
+    color: var(--rewind-ink);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+  .dateline i {
+    margin: 0 4px;
+    font-style: normal;
+  }
+  .mock {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .mock i {
+    width: 6px;
+    height: 6px;
+    margin: 0;
+    border-radius: 50%;
+    background: var(--rewind-gym);
+  }
+  .back-link {
+    color: var(--rewind-gym) !important;
+  }
+
+  .hero {
+    border-top: 1px solid var(--rewind-ink);
+    border-bottom: 1px solid var(--rewind-ink);
+  }
+  .hero-top,
+  .hero-bottom {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    color: var(--rewind-muted);
+    font: 10px/1.5 var(--mono);
+    letter-spacing: 0.075em;
+    text-transform: uppercase;
+  }
+  .hero-top {
+    padding: 10px 0 0;
+  }
+  .hero-bottom {
+    padding: 0 0 11px;
+  }
+  .hero-bottom em {
+    color: var(--rewind-ink);
+    font-style: normal;
+  }
+  .hero-top i,
+  .hero-bottom i {
+    color: var(--rewind-gym);
+    margin: 0 3px;
+    font-style: normal;
+  }
+  .hero-main {
+    display: grid;
+    grid-template-columns: 1fr 215px;
+    align-items: end;
+    gap: 35px;
+    padding: 34px 0 29px;
+  }
+  .eyebrow {
+    margin: 0 0 12px;
+    color: var(--rewind-muted);
+    font: 11px/1.4 var(--mono);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+  .hero h1 {
+    margin: 0;
+    font: 700 clamp(32px, 5.2vw, 62px)/1.05 var(--serif);
+    letter-spacing: -0.06em;
+  }
+  .hero h1 > span {
+    display: block;
+    white-space: nowrap;
+  }
+  .hero h1 em {
+    font-weight: 400;
+  }
+  .hero h1 strong {
+    display: block;
+    margin-top: 2px;
+    font-family: "Inter", ui-sans-serif, system-ui, sans-serif;
+    font-size: clamp(75px, 17vw, 170px);
+    font-weight: 700;
+    letter-spacing: -0.095em;
+    line-height: 0.88;
+  }
+  .hero h1 strong span {
+    color: var(--rewind-gym);
+  }
+  .hero-side {
+    align-self: end;
+    padding-bottom: 7px;
+  }
+  .hero-side-mark {
+    display: block;
+    margin-bottom: 9px;
+    color: var(--rewind-gym);
+    font: 30px/1 var(--mono);
+  }
+  .hero-side p {
+    margin: 0 0 13px;
+    max-width: 22ch;
+    font: 400 15px/1.65 var(--serif);
+  }
+  .hero-sign {
+    color: var(--rewind-muted);
+    font: 10px/1.6 var(--mono);
+  }
+  .hero-sign b {
+    color: var(--rewind-ink);
+  }
+  .jump {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 7px 21px;
+    padding: 13px 0;
+    border-bottom: 1px dashed var(--rewind-rule);
+    font: 11px/1.5 var(--mono);
+  }
+  .jump > span {
+    margin-right: auto;
+    color: var(--rewind-muted);
+  }
+  .jump a:hover {
+    color: var(--rewind-gym);
+  }
+
+  .intro {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 30px;
+    padding: 52px 0 47px;
+  }
+  .section-id {
+    color: var(--rewind-muted);
+    font: 10px/1.5 var(--mono);
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+  }
+  .intro .section-id {
+    margin-top: 5px;
+  }
+  .intro h2 {
+    max-width: 29ch;
+    margin: 0 0 12px;
+    font: 700 clamp(22px, 3.5vw, 31px)/1.35 var(--serif);
+    letter-spacing: -0.035em;
+  }
+  .intro h2 em {
+    color: var(--rewind-gym);
+    font-weight: 400;
+  }
+  .intro > div > p:not(.section-id) {
+    max-width: 61ch;
+    margin: 0 0 10px;
+    color: var(--rewind-muted);
+    font-size: 14px;
+  }
+  .song {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px 20px;
+    margin-top: 23px;
+    padding-top: 13px;
+    border-top: 1px dashed var(--rewind-rule);
+    scroll-margin-top: 22px;
+  }
+  .song h3 {
+    margin: 3px 0;
+    font: 700 19px/1.3 var(--serif);
+  }
+  .song p:not(.section-id) {
+    margin: 0;
+    color: var(--rewind-muted);
+    font: 10px/1.5 var(--mono);
+  }
+  .song a {
+    color: var(--rewind-gym);
+    font: 10px/1.5 var(--mono);
+    white-space: nowrap;
+  }
+  .sample-note {
+    display: block;
+    margin-top: 11px;
+    color: var(--rewind-muted);
+    font: 10px/1.5 var(--mono);
+  }
+
+  .section {
+    padding: 27px 0 37px;
+    border-top: 1px solid var(--rewind-rule);
+    scroll-margin-top: 22px;
+  }
+  .section-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 15px 24px;
+    margin-bottom: 21px;
+  }
+  .section-head h2,
+  .next h2 {
+    margin: 6px 0 0;
+    font: 700 clamp(23px, 3.6vw, 33px)/1.22 var(--serif);
+    letter-spacing: -0.035em;
+  }
+  .section-head h2 em,
+  .next h2 em {
+    font-weight: 400;
+  }
+  .section-head > p {
+    margin: 0;
+    color: var(--rewind-muted);
+    font: 10px/1.6 var(--mono);
+    text-align: right;
+  }
+  .stats {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    margin: 0;
+    border: 1px solid var(--rewind-rule);
+  }
+  .stats[data-single] {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .stats[data-single] .stat {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    gap: 0 20px;
+  }
+  .stats[data-single] .stat dd {
+    grid-column: 2;
+    grid-row: 1 / 3;
+    margin: 0;
+  }
+  .stats[data-single] .stat p {
+    grid-column: 1;
+  }
+  .stats[data-single] .stat:last-child {
+    grid-column: 1 / -1;
+  }
+  .stat {
+    min-width: 0;
+    padding: 15px 15px 13px;
+    border-left: 1px solid var(--rewind-rule);
+  }
+  .stat:first-child {
+    border-left: 0;
+  }
+  .stat:first-child dd strong {
+    font-size: clamp(23px, 3.5vw, 37px);
+  }
+  .gym {
+    --tone: var(--rewind-gym);
+  }
+  .read {
+    --tone: var(--rewind-read);
+  }
+  .work {
+    --tone: var(--rewind-ink);
+  }
+  .stat dt {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--rewind-muted);
+    font: 10px/1.4 var(--mono);
+  }
+  .stat dt i {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--tone);
+  }
+  .stat dd {
+    display: flex;
+    align-items: baseline;
+    gap: 5px;
+    margin: 5px 0 0;
+    white-space: nowrap;
+  }
+  .stat dd strong {
+    color: var(--tone);
+    font-size: clamp(25px, 4.5vw, 43px);
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: -0.07em;
+  }
+  .stat dd span {
+    color: var(--rewind-muted);
+    font: 10px var(--mono);
+  }
+  .stat p {
+    margin: 5px 0 0;
+    color: var(--rewind-muted);
+    font: 9px/1.4 var(--mono);
+  }
+  .rhythm {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 22px;
+    align-items: end;
+    padding: 23px 0 1px;
+  }
+  .rhythm p {
+    margin: 6px 0;
+    font: 400 15px/1.45 var(--serif);
+  }
+  .rhythm p em {
+    color: var(--rewind-gym);
+  }
+  .rhythm .sample-note {
+    margin-top: 4px;
+  }
+  .months {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    gap: 5px;
+  }
+  .month {
+    min-width: 0;
+    text-align: center;
+    color: var(--rewind-muted);
+    font: 8px/1.4 var(--mono);
+  }
+  .month-track {
+    display: flex;
+    align-items: end;
+    height: 58px;
+    margin-bottom: 4px;
+    border-bottom: 1px solid var(--rewind-rule);
+  }
+  .month-track span {
+    width: 100%;
+    height: var(--height);
+    border-radius: 2px 2px 0 0;
+    background: var(--rewind-gym);
+    opacity: 0.75;
+  }
+  .month.read .month-track span {
+    background: var(--rewind-read);
+  }
+  .month.work .month-track span {
+    background: var(--rewind-dot);
+    opacity: 1;
+  }
+
+  .timeline {
+    margin: 0;
+  }
+  .timeline li {
+    display: grid;
+    grid-template-columns: 66px 1fr;
+    gap: 18px;
+    padding: 16px 0;
+    border-top: 1px dashed var(--rewind-rule);
+  }
+  .timeline-date {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 7px;
+    color: var(--rewind-muted);
+    font: 11px/1.5 var(--mono);
+  }
+  .timeline-date i {
+    width: 6px;
+    height: 6px;
+    border: 1px solid var(--rewind-gym);
+    border-radius: 50%;
+    flex: none;
+  }
+  .entry-label {
+    color: var(--tone, var(--rewind-gym));
+    font: 10px/1.5 var(--mono);
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+  .timeline h3 {
+    margin: 4px 0 3px;
+    font: 700 18px/1.3 var(--serif);
+    letter-spacing: -0.025em;
+  }
+  .entry-text {
+    margin: 0;
+    color: var(--rewind-muted);
+    font-size: 13px;
+  }
+  .text-link {
+    display: inline-block;
+    margin-top: 6px;
+    color: var(--rewind-gym) !important;
+    font: 10px/1.5 var(--mono);
+  }
+  .text-link span {
+    margin-left: 3px;
+  }
+
+  .media-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    margin: 0;
+    border: 1px solid var(--rewind-rule);
+  }
+  .media-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    padding: 15px;
+    border-left: 1px solid var(--rewind-rule);
+    border-top: 2px solid var(--tone);
+  }
+  .media-card:nth-child(3n + 1) {
+    border-left: 0;
+  }
+  .media-card:nth-child(n + 4) {
+    border-top: 1px solid var(--rewind-rule);
+  }
+  .media-card h3 {
+    margin: 11px 0 3px;
+    font: 700 17px/1.35 var(--serif);
+    letter-spacing: -0.025em;
+  }
+  .favorite-photo {
+    margin: auto 0 0;
+    padding-top: 12px;
+  }
+  .favorite-photo img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    height: auto;
+    object-fit: cover;
+    background: var(--rewind-panel);
+  }
+  .favorite-photo figcaption {
+    margin-top: 6px;
+    color: var(--rewind-muted);
+    font: 9px/1.5 var(--mono);
+  }
+  .favorite-photo a {
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+  .places-list,
+  .firsts-list {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0 15px;
+    margin: 0;
+  }
+  .firsts-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .places-list li,
+  .firsts-list li {
+    display: flex;
+    align-items: baseline;
+    gap: 9px;
+    padding: 11px 0;
+    border-top: 1px dashed var(--rewind-rule);
+    font-size: 13px;
+  }
+  .places-list li span,
+  .firsts-list li span {
+    color: var(--rewind-gym);
+    font: 10px/1.5 var(--mono);
+  }
+  .places-list li:first-child {
+    color: var(--rewind-gym);
+  }
+
+  .next {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 13px 35px;
+  }
+  .next > div > p:not(.section-id) {
+    margin: 10px 0 0;
+    color: var(--rewind-muted);
+    font-size: 13px;
+    max-width: 36ch;
+  }
+  .next dl {
+    margin: 0;
+  }
+  .next dl div {
+    display: grid;
+    grid-template-columns: 60px 1fr;
+    gap: 8px;
+    padding: 8px 0;
+    border-bottom: 1px dashed var(--rewind-rule);
+  }
+  .next dl div:first-child {
+    padding-top: 0;
+  }
+  .next dt {
+    color: var(--rewind-gym);
+    font: 10px/1.6 var(--mono);
+  }
+  .next dt span {
+    margin-right: 3px;
+    color: var(--rewind-muted);
+  }
+  .next dd {
+    margin: 0;
+    font-size: 12px;
+  }
+  .next .sample-note {
+    grid-column: 1 / -1;
+    margin-top: 0;
+  }
+  .footer {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px 20px;
+    padding: 15px 0 23px;
+    border-top: 1px solid var(--rewind-ink);
+    color: var(--rewind-muted);
+    font: 10px/1.5 var(--mono);
+  }
+  .footer b {
+    color: var(--rewind-ink);
+  }
+  .footer a {
+    color: var(--rewind-gym);
+    white-space: nowrap;
+  }
+
+  @media (min-width: 720px) {
+    .rewind {
+      padding: 0 48px 48px;
+    }
+    .top {
+      min-height: 80px;
+    }
+    .dateline {
+      margin-top: 30px;
+    }
+    .hero-main {
+      padding: 49px 0 39px;
+      gap: 65px;
+      grid-template-columns: 1fr 260px;
+    }
+    .hero-side p {
+      font-size: 17px;
+    }
+    .hero-sign,
+    .hero-top,
+    .hero-bottom,
+    .jump,
+    .section-id {
+      font-size: 11px;
+    }
+    .intro {
+      padding: 68px 0 60px;
+    }
+    .section {
+      padding: 35px 0 50px;
+    }
+    .section-head {
+      margin-bottom: 27px;
+    }
+    .section-head > p {
+      font-size: 11px;
+    }
+    .stats {
+      margin-top: 6px;
+    }
+    .stat {
+      padding: 20px 22px 18px;
+    }
+    .stat dt {
+      font-size: 11px;
+    }
+    .stat dd span,
+    .stat p {
+      font-size: 11px;
+    }
+    .rhythm {
+      padding-top: 30px;
+      gap: 35px;
+    }
+    .months {
+      gap: 10px;
+    }
+    .month {
+      font-size: 10px;
+    }
+    .month-track {
+      height: 70px;
+    }
+    .timeline li {
+      grid-template-columns: 85px 1fr;
+      gap: 25px;
+      padding: 19px 0;
+    }
+    .timeline h3 {
+      font-size: 21px;
+    }
+    .entry-text {
+      font-size: 14px;
+    }
+    .media-card {
+      padding: 20px;
+    }
+    .media-card h3 {
+      font-size: 19px;
+    }
+    .places-list li,
+    .firsts-list li {
+      font-size: 14px;
+    }
+    .next {
+      gap: 17px 65px;
+    }
+    .footer {
+      padding-top: 20px;
+    }
+  }
+  @media (min-width: 521px) and (max-width: 719px) {
+    .stats {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+    .stat:nth-child(4) {
+      border-left: 0;
+    }
+    .stat:nth-child(n + 4) {
+      border-top: 1px solid var(--rewind-rule);
+    }
+    .stat:last-child {
+      grid-column: span 2;
+    }
+    .media-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .media-card:nth-child(n) {
+      border-left: 1px solid var(--rewind-rule);
+      border-top: 1px solid var(--rewind-rule);
+    }
+    .media-card:nth-child(2n + 1) {
+      border-left: 0;
+    }
+    .media-card:nth-child(-n + 2) {
+      border-top: 2px solid var(--tone);
+    }
+  }
+  @media (max-width: 520px) {
+    .rewind {
+      padding: 0 16px 25px;
+    }
+    .top {
+      min-height: 60px;
+      gap: 8px;
+    }
+    .top-right {
+      gap: 9px;
+    }
+    .wordmark {
+      gap: 5px;
+      font-size: 10px;
+    }
+    .hero-main {
+      grid-template-columns: 1fr;
+      gap: 18px;
+      padding: 29px 0 20px;
+    }
+    .hero h1 strong {
+      font-size: clamp(78px, 23vw, 115px);
+    }
+    .hero-side {
+      display: grid;
+      grid-template-columns: 21px 1fr;
+      column-gap: 8px;
+      padding-bottom: 0;
+    }
+    .hero-side-mark {
+      grid-row: 1 / 3;
+      margin: 2px 0 0;
+      font-size: 23px;
+    }
+    .hero-side p {
+      margin-bottom: 4px;
+      max-width: none;
+      font-size: 13px;
+    }
+    .hero-sign {
+      grid-column: 2;
+    }
+    .hero-top,
+    .hero-bottom {
+      font-size: 8px;
+    }
+    .jump {
+      gap: 6px 12px;
+      font-size: 10px;
+    }
+    .jump > span {
+      flex-basis: 100%;
+    }
+    .intro {
+      grid-template-columns: 1fr;
+      gap: 9px;
+      padding: 35px 0;
+    }
+    .song {
+      align-items: start;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .section-head {
+      align-items: start;
+      flex-direction: column;
+      gap: 7px;
+      margin-bottom: 16px;
+    }
+    .section-head > p {
+      text-align: left;
+    }
+    .section-head > p br {
+      display: none;
+    }
+    .stats {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .stat {
+      padding: 13px;
+    }
+    .stat:nth-child(odd) {
+      border-left: 0;
+    }
+    .stat:nth-child(n + 3) {
+      border-top: 1px solid var(--rewind-rule);
+    }
+    .stat:last-child {
+      grid-column: 1 / -1;
+    }
+    .stat dd strong {
+      font-size: 35px;
+    }
+    .stat:first-child dd strong {
+      font-size: 31px;
+    }
+    .rhythm {
+      grid-template-columns: 1fr;
+      gap: 13px;
+    }
+    .month-track {
+      height: 46px;
+    }
+    .timeline li {
+      grid-template-columns: 46px 1fr;
+      gap: 12px;
+    }
+    .timeline-date {
+      font-size: 10px;
+    }
+    .media-grid {
+      grid-template-columns: 1fr;
+    }
+    .media-card {
+      border-left: 0;
+      border-top: 1px solid var(--rewind-rule);
+    }
+    .media-card:first-child {
+      border-top: 2px solid var(--tone);
+    }
+    .media-card h3 {
+      margin-top: 7px;
+    }
+    .places-list,
+    .firsts-list {
+      grid-template-columns: 1fr;
+    }
+    .next {
+      grid-template-columns: 1fr;
+      gap: 15px;
+    }
+    .footer {
+      flex-direction: column;
+    }
+  }
+  @media (max-width: 340px) {
+    .top-right {
+      gap: 6px;
+      font-size: 9px;
+    }
+    .wordmark {
+      font-size: 9px;
+    }
+    .hero h1 {
+      font-size: 29px;
+    }
+    .hero h1 strong {
+      font-size: 72px;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    :global(html[data-preview="rewind"]) {
+      scroll-behavior: auto;
+    }
+  }
+</style>

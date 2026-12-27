@@ -1,30 +1,409 @@
 {
-  "syncedAt": "2026-11-19",
+  "syncedAt": "2026-12-27",
   "sourceHost": "arcadia",
+  "fingerprint": "sha256:1f29ca7cf0560654",
   "unit": "kg",
   "streak": {
-    "currentWeeks": 4,
-    "bestWeeks": 4,
+    "currentWeeks": 25,
+    "bestWeeks": 25,
     "minPerWeek": 1
   },
-  "activeDays52w": 10,
+  "activeDays52w": 83,
   "windows": {
     "ytd": {
-      "sessions": 11,
-      "avgPerWeek": 3.3,
-      "sets": 285,
-      "tonnage": 16.2,
-      "avgTonnage": 1.48
+      "sessions": 84,
+      "avgPerWeek": 3.4,
+      "sets": 1104,
+      "tonnage": 87.8,
+      "avgTonnage": 1.05
     },
     "d90": {
-      "sessions": 11,
+      "sessions": 43,
       "avgPerWeek": 3.3,
-      "sets": 285,
-      "tonnage": 16.2,
-      "avgTonnage": 1.48
+      "sets": 1063,
+      "tonnage": 87.8,
+      "avgTonnage": 2.04
     }
   },
   "days": [
+    {
+      "date": "2026-07-09",
+      "routine": "Gym session",
+      "sets": 1,
+      "durationMin": 60,
+      "prs": 0
+    },
+    {
+      "date": "2026-07-10",
+      "routine": "Gym session",
+      "sets": 1,
+      "durationMin": 60,
+      "prs": 0
+    },
+    {
+      "date": "2026-07-11",
+      "routine": "Gym session",
+      "sets": 1,
+      "durationMin": 60,
+      "prs": 0
+    },
+    {
+      "date": "2026-07-12",
+      "routine": "Gym session",
+      "sets": 1,
+      "durationMin": 60,
+      "prs": 0
+    },
+    {
+      "date": "2026-07-14",
+      "routine": "Gym session",
+      "sets": 1,
+      "durationMin": 60,
+      "prs": 0
+    },
+    {
+      "date": "2026-07-15",
+      "routine": "Gym session",
+      "sets": 1,
+      "durationMin": 60,
+      "prs": 0
+    },
+    {
+      "date": "2026-07-16",
+      "routine": "Gym session",
+      "sets": 1,
+      "durationMin": 60,
+      "prs": 0
+    },
+    {
+      "date": "2026-07-20",
+      "routine": "Gym session",
+      "sets": 1,
+      "durationMin": 60,
+      "prs": 0
+    },
+    {
+      "date": "2026-07-21",
+      "routine": "Gym session",
+      "sets": 1,
+      "durationMin": 60,
+      "prs": 0
+    },
+    {
+      "date": "2026-07-22",
+      "routine": "Gym session",
+      "sets": 1,
+      "durationMin": 60,
+      "prs": 0
+    },
+    {
+      "date": "2026-07-23",
+      "routine": "Gym session",
+      "sets": 1,
+      "durationMin": 60,
+      "prs": 0
+    },
+    {
+      "date": "2026-07-25",
+      "routine": "Gym session",
+      "sets": 1,
+      "durationMin": 60,
+      "prs": 0
+    },
+    {
+      "date": "2026-07-29",
+      "routine": "Gym session",
+      "sets": 1,
+      "durationMin": 60,
+      "prs": 0
+    },
+    {
+      "date": "2026-08-05",
+      "routine": "Gym session",
+      "sets": 1,
+      "durationMin": 60,
+      "prs": 0
+    },
+    {
+      "date": "2026-08-06",
+      "routine": "Gym session",
+      "sets": 1,
+      "durationMin": 60,
+      "prs": 0
+    },
+    {
+      "date": "2026-08-08",
+      "routine": "Gym session",
+      "sets": 1,
+      "durationMin": 60,
+      "prs": 0
+    },
+    {
+      "date": "2026-08-09",
+      "routine": "Gym session",
+      "sets": 1,
+      "durationMin": 60,
+      "prs": 0
+    },
+    {
+      "date": "2026-08-10",
+      "routine": "Gym session",
+      "sets": 1,
+      "durationMin": 60,
+      "prs": 0
+    },
+    {
+      "date": "2026-08-13",
+      "routine": "Gym session",
+      "sets": 1,
+      "durationMin": 60,
+      "prs": 0
+    },
+    {
+      "date": "2026-08-14",
+      "routine": "Gym session",
+      "sets": 1,
+      "durationMin": 60,
+      "prs": 0
+    },
+    {
+      "date": "2026-08-15",
+      "routine": "Gym session",
+      "sets": 1,
+      "durationMin": 60,
+      "prs": 0
+    },
+    {
+      "date": "2026-08-16",
+      "routine": "Gym session",
+      "sets": 1,
+      "durationMin": 60,
+      "prs": 0
+    },
+    {
+      "date": "2026-08-17",
+      "routine": "Gym session",
+      "sets": 1,
+      "durationMin": 60,
+      "prs": 0
+    },
+    {
+      "date": "2026-08-18",
+      "routine": "Gym session",
+      "sets": 1,
+      "durationMin": 60,
+      "prs": 0
+    },
+    {
+      "date": "2026-08-19",
+      "routine": "Gym session",
+      "sets": 1,
+      "durationMin": 60,
+      "prs": 0
+    },
+    {
+      "date": "2026-08-20",
+      "routine": "Gym session",
+      "sets": 1,
+      "durationMin": 60,
+      "prs": 0
+    },
+    {
+      "date": "2026-08-24",
+      "routine": "Gym session",
+      "sets": 1,
+      "durationMin": 60,
+      "prs": 0
+    },
+    {
+      "date": "2026-08-25",
+      "routine": "Gym session",
+      "sets": 1,
+      "durationMin": 60,
+      "prs": 0
+    },
+    {
+      "date": "2026-08-26",
+      "routine": "Gym session",
+      "sets": 1,
+      "durationMin": 60,
+      "prs": 0
+    },
+    {
+      "date": "2026-08-29",
+      "routine": "Gym session",
+      "sets": 1,
+      "durationMin": 60,
+      "prs": 0
+    },
+    {
+      "date": "2026-08-30",
+      "routine": "Gym session",
+      "sets": 1,
+      "durationMin": 60,
+      "prs": 0
+    },
+    {
+      "date": "2026-09-01",
+      "routine": "Gym session",
+      "sets": 1,
+      "durationMin": 60,
+      "prs": 0
+    },
+    {
+      "date": "2026-09-02",
+      "routine": "Gym session",
+      "sets": 1,
+      "durationMin": 60,
+      "prs": 0
+    },
+    {
+      "date": "2026-09-03",
+      "routine": "Gym session",
+      "sets": 1,
+      "durationMin": 60,
+      "prs": 0
+    },
+    {
+      "date": "2026-09-05",
+      "routine": "Gym session",
+      "sets": 1,
+      "durationMin": 60,
+      "prs": 0
+    },
+    {
+      "date": "2026-09-08",
+      "routine": "Gym session",
+      "sets": 1,
+      "durationMin": 60,
+      "prs": 0
+    },
+    {
+      "date": "2026-09-17",
+      "routine": "Gym session",
+      "sets": 1,
+      "durationMin": 60,
+      "prs": 0
+    },
+    {
+      "date": "2026-09-21",
+      "routine": "Gym session",
+      "sets": 1,
+      "durationMin": 60,
+      "prs": 0
+    },
+    {
+      "date": "2026-09-23",
+      "routine": "Gym session",
+      "sets": 1,
+      "durationMin": 60,
+      "prs": 0
+    },
+    {
+      "date": "2026-09-24",
+      "routine": "Gym session",
+      "sets": 1,
+      "durationMin": 60,
+      "prs": 0
+    },
+    {
+      "date": "2026-09-28",
+      "routine": "Gym session",
+      "sets": 1,
+      "durationMin": 60,
+      "prs": 0
+    },
+    {
+      "date": "2026-09-29",
+      "routine": "Gym session",
+      "sets": 1,
+      "durationMin": 60,
+      "prs": 0
+    },
+    {
+      "date": "2026-10-05",
+      "routine": "Gym session",
+      "sets": 1,
+      "durationMin": 60,
+      "prs": 0
+    },
+    {
+      "date": "2026-10-07",
+      "routine": "Gym session",
+      "sets": 1,
+      "durationMin": 60,
+      "prs": 0
+    },
+    {
+      "date": "2026-10-09",
+      "routine": "Gym session",
+      "sets": 1,
+      "durationMin": 60,
+      "prs": 0
+    },
+    {
+      "date": "2026-10-13",
+      "routine": "Gym session",
+      "sets": 1,
+      "durationMin": 60,
+      "prs": 0
+    },
+    {
+      "date": "2026-10-14",
+      "routine": "Gym session",
+      "sets": 1,
+      "durationMin": 60,
+      "prs": 0
+    },
+    {
+      "date": "2026-10-15",
+      "routine": "Gym session",
+      "sets": 1,
+      "durationMin": 60,
+      "prs": 0
+    },
+    {
+      "date": "2026-10-16",
+      "routine": "Gym session",
+      "sets": 1,
+      "durationMin": 60,
+      "prs": 0
+    },
+    {
+      "date": "2026-10-20",
+      "routine": "Gym session",
+      "sets": 1,
+      "durationMin": 60,
+      "prs": 0
+    },
+    {
+      "date": "2026-10-21",
+      "routine": "Gym session",
+      "sets": 1,
+      "durationMin": 60,
+      "prs": 0
+    },
+    {
+      "date": "2026-10-23",
+      "routine": "Gym session",
+      "sets": 1,
+      "durationMin": 60,
+      "prs": 0
+    },
+    {
+      "date": "2026-10-24",
+      "routine": "Gym session",
+      "sets": 1,
+      "durationMin": 60,
+      "prs": 0
+    },
+    {
+      "date": "2026-10-27",
+      "routine": "Gym session",
+      "sets": 1,
+      "durationMin": 60,
+      "prs": 0
+    },
     {
       "date": "2026-10-28",
       "routine": "Legs",
@@ -94,6 +473,139 @@
       "sets": 31,
       "durationMin": 87,
       "prs": 0
+    },
+    {
+      "date": "2026-11-27",
+      "routine": "Home Workout",
+      "sets": 11,
+      "durationMin": null,
+      "prs": 0
+    },
+    {
+      "date": "2026-11-28",
+      "routine": "Arms + Abs + Light Arms + Full Abs",
+      "sets": 41,
+      "durationMin": 77,
+      "prs": 1
+    },
+    {
+      "date": "2026-11-29",
+      "routine": "Legs + Core",
+      "sets": 47,
+      "durationMin": 72,
+      "prs": 5
+    },
+    {
+      "date": "2026-12-01",
+      "routine": "Push",
+      "sets": 42,
+      "durationMin": 84,
+      "prs": 3
+    },
+    {
+      "date": "2026-12-02",
+      "routine": "Pull",
+      "sets": 27,
+      "durationMin": 53,
+      "prs": 4
+    },
+    {
+      "date": "2026-12-04",
+      "routine": "Arms + Abs",
+      "sets": 45,
+      "durationMin": 98,
+      "prs": 2
+    },
+    {
+      "date": "2026-12-05",
+      "routine": "Push + Shins",
+      "sets": 27,
+      "durationMin": 58,
+      "prs": 1
+    },
+    {
+      "date": "2026-12-06",
+      "routine": "Legs + Shins + Core",
+      "sets": 70,
+      "durationMin": 125,
+      "prs": 6
+    },
+    {
+      "date": "2026-12-10",
+      "routine": "Legs + Shins + Core",
+      "sets": 40,
+      "durationMin": 62,
+      "prs": 1
+    },
+    {
+      "date": "2026-12-11",
+      "routine": "Push + Core + Cosy stretch",
+      "sets": 50,
+      "durationMin": 99,
+      "prs": 2
+    },
+    {
+      "date": "2026-12-12",
+      "routine": "Arms + Core + Cosy stretch",
+      "sets": 46,
+      "durationMin": 117,
+      "prs": 1
+    },
+    {
+      "date": "2026-12-14",
+      "routine": "Back + Cardio + Core + Stretch",
+      "sets": 61,
+      "durationMin": 115,
+      "prs": 6
+    },
+    {
+      "date": "2026-12-15",
+      "routine": "Chest + Cardio + Core + Stretch",
+      "sets": 23,
+      "durationMin": 50,
+      "prs": 2
+    },
+    {
+      "date": "2026-12-18",
+      "routine": "Arms + Cardio + Core + Stretch",
+      "sets": 6,
+      "durationMin": 15,
+      "prs": 0
+    },
+    {
+      "date": "2026-12-22",
+      "routine": "Chest + Cardio + Core + Stretch",
+      "sets": 37,
+      "durationMin": 80,
+      "prs": 2
+    },
+    {
+      "date": "2026-12-23",
+      "routine": "Legs + Shins + Core + Stretch",
+      "sets": 43,
+      "durationMin": 75,
+      "prs": 2
+    },
+    {
+      "date": "2026-12-24",
+      "routine": "Arms + Cardio + Core + Stretch",
+      "sets": 60,
+      "durationMin": 120,
+      "prs": 1
+    },
+    {
+      "date": "2026-12-25",
+      "routine": "Shoulders + Cardio + Core + Stretch",
+      "sets": 47,
+      "durationMin": 86,
+      "prs": 3
+    },
+    {
+      "date": "2026-12-26",
+      "routine": "Chest + Core + Stretch",
+      "sets": 42,
+      "durationMin": 104,
+      "prs": 1
     }
   ]
 }

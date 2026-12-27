@@ -160,6 +160,7 @@ const expEntries = experience.map((e) => {
           <li><a href="/lab">→ the machine room</a></li>
           <li><a href="/blog">→ writing</a></li>
           <li><a href="/life">→ life off-screen</a></li>
+          <li><a href="/life/rewind/2026">→ 2026 year rewind</a></li>
           <li><a href="/trading">→ the trading desk</a></li>
           <li><a href="/cursed-knowledge">→ cursed knowledge</a></li>
           <li><a href="/contact">→ get in touch</a></li>
@@ -500,6 +501,10 @@ const expEntries = experience.map((e) => {
         </h2>
         <a href="/life" class="block-more">open the ledger →</a>
       </header>
+
+      <p class="rewind-teaser">
+        <a href="/life/rewind/2026"><span>2026 year rewind</span> — snow, trekking, and a year of firsts <span aria-hidden="true">↗</span></a>
+      </p>
 
       <div class="machine-teaser">
         <div class="machine-teaser-item">
@@ -1071,6 +1076,20 @@ const expEntries = experience.map((e) => {
   }
   .life-italic-title {
     font-style: italic;
+  }
+  .rewind-teaser {
+    margin: 0 0 0.75rem;
+    color: var(--color-muted);
+    font: 0.75rem/1.6 ui-monospace, monospace;
+  }
+  .rewind-teaser a {
+    text-decoration: none;
+  }
+  .rewind-teaser a:hover {
+    color: var(--color-text);
+  }
+  .rewind-teaser span:first-child {
+    color: var(--color-text);
   }
   .life-teaser-dots {
     display: flex;

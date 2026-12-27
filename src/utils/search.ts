@@ -1,7 +1,7 @@
 import type { CollectionEntry } from "astro:content";
 
 export interface SearchItem {
-  type: "blog" | "project" | "trading";
+  type: "blog" | "project" | "trading" | "page";
   slug: string;
   title: string;
   description: string;

@@ -1,47 +1,47 @@
 {
-  "syncedAt": "2026-11-26",
+  "syncedAt": "2026-12-26",
   "sourceHost": "arcadia",
-  "fingerprint": "sha256:f4fadfeed427e11e",
+  "fingerprint": "sha256:4f9a36678acf5d02",
   "timezone": "Asia/Kolkata",
   "rolloverHour": 4,
-  "libraryCount": 17,
-  "totalWordsIndexed": 1756137,
+  "libraryCount": 55,
+  "totalWordsIndexed": 4748196,
   "streak": {
-    "currentDays": 4,
+    "currentDays": 2,
     "bestDays": 34
   },
-  "activeDays52w": 252,
+  "activeDays52w": 270,
   "windows": {
     "ytd": {
-      "hours": 396.5,
-      "avgHoursPerWeek": 8.4,
-      "activeDays": 247,
-      "sessions": 343,
-      "booksFinished": 7,
-      "pagesTurned": 434
+      "hours": 412.4,
+      "avgHoursPerWeek": 8,
+      "activeDays": 266,
+      "sessions": 526,
+      "booksFinished": 14,
+      "pagesTurned": 1224
     },
     "d90": {
-      "hours": 26,
-      "avgHoursPerWeek": 2,
-      "activeDays": 46,
-      "sessions": 123,
-      "booksFinished": 1,
-      "pagesTurned": 434
+      "hours": 30.7,
+      "avgHoursPerWeek": 2.4,
+      "activeDays": 39,
+      "sessions": 277,
+      "booksFinished": 3,
+      "pagesTurned": 1224
     }
   },
   "currentlyReading": [
     {
-      "title": "Raavan: Enemy of Aryavarta",
-      "author": "Amish Tripathi",
-      "series": "Ram Chandra",
-      "seriesIndex": 3,
+      "title": "Dune",
+      "author": "Frank Herbert",
+      "series": "Dune",
+      "seriesIndex": 1,
       "category": "book",
-      "progressPct": 7.4,
-      "wordCount": 95841,
-      "wordsLeft": 88749,
-      "estHoursLeft": 7.1,
+      "progressPct": 60.7,
+      "wordCount": 201401,
+      "wordsLeft": 79151,
+      "estHoursLeft": 4.8,
       "device": "cubs",
-      "lastReadDate": "2026-11-25"
+      "lastReadDate": "2026-12-25"
     },
     {
       "title": "A Thousand Splendid Suns",
@@ -52,39 +52,52 @@
       "progressPct": 3.4,
       "wordCount": 108097,
       "wordsLeft": 104422,
-      "estHoursLeft": 8.3,
+      "estHoursLeft": 6.3,
+      "device": "cubs",
+      "lastReadDate": "2026-12-20"
+    },
+    {
+      "title": "System Design Interview – An Insider's Guide",
+      "author": "Alex Xu",
+      "series": null,
+      "seriesIndex": null,
+      "category": "book",
+      "progressPct": 44.1,
+      "wordCount": 46840,
+      "wordsLeft": 26184,
+      "estHoursLeft": 1.6,
       "device": "web",
-      "lastReadDate": "2026-11-22"
+      "lastReadDate": "2026-12-13"
     }
   ],
   "stacks": [
     {
-      "id": "lord-of-mysteries-2-circle-of-inevitability-volume-1-cuttlefish-that-loves-diving",
-      "shortTitle": "Circle of Inevitability",
-      "title": "Lord of Mysteries 2: Circle of Inevitability Volume 1",
+      "id": "lord-of-mysteries-2-circle-of-inevitability",
+      "shortTitle": "Lord of Mysteries 2: Circle of Inevitability",
+      "title": "Lord of Mysteries 2: Circle of Inevitability (8 vols)",
       "author": "Cuttlefish That Loves Diving",
-      "category": "light novel · lord of mysteries 2: circle of inevitability #1",
+      "category": "light novel",
       "series": "Lord of Mysteries 2: Circle of Inevitability",
-      "volumeCount": 1,
-      "scaleLabel": "#1",
+      "volumeCount": 8,
+      "scaleLabel": "8 vols",
       "wordCount": null,
       "hours": 170.1,
       "status": "finished",
       "active": false,
       "progressPct": null,
       "rating": 3.5,
-      "lastDate": "2026-04-19",
+      "lastDate": "2026-04-21",
       "tone": "ochre"
     },
     {
       "id": "lord-of-mysteries",
       "shortTitle": "Lord of Mysteries",
-      "title": "Lord of Mysteries (7 vols)",
+      "title": "Lord of Mysteries (9 vols)",
       "author": "Cuttlefish That Loves Diving",
       "category": "light novel",
       "series": "Lord of Mysteries",
-      "volumeCount": 7,
-      "scaleLabel": "7 vols",
+      "volumeCount": 9,
+      "scaleLabel": "9 vols",
       "wordCount": null,
       "hours": 87.7,
       "status": "finished",
@@ -131,22 +144,58 @@
       "tone": "teal"
     },
     {
-      "id": "sita-warrior-of-mithila-amish-tripathi",
-      "shortTitle": "Sita: Warrior of Mithila",
-      "title": "Sita: Warrior of Mithila",
+      "id": "ram-chandra",
+      "shortTitle": "Ram Chandra",
+      "title": "Ram Chandra (3 vols)",
       "author": "Amish Tripathi",
-      "category": "book · ram chandra #2",
+      "category": "book",
       "series": "Ram Chandra",
-      "volumeCount": 1,
-      "scaleLabel": "93.4k words",
-      "wordCount": 93352,
-      "hours": 7.4,
+      "volumeCount": 3,
+      "scaleLabel": "3 vols",
+      "wordCount": 313462,
+      "hours": 19.1,
       "status": "finished",
       "active": false,
       "progressPct": null,
       "rating": 3,
-      "lastDate": "2026-11-25",
+      "lastDate": "2026-12-20",
       "tone": "rust"
+    },
+    {
+      "id": "dune-frank-herbert",
+      "shortTitle": "Dune",
+      "title": "Dune",
+      "author": "Frank Herbert",
+      "category": "book · dune #1",
+      "series": "Dune",
+      "volumeCount": 1,
+      "scaleLabel": "201.4k words · 60.7%",
+      "wordCount": 201401,
+      "hours": 4.2,
+      "status": "reading",
+      "active": true,
+      "progressPct": 60.7,
+      "rating": null,
+      "lastDate": "2026-12-25",
+      "tone": "amber"
+    },
+    {
+      "id": "system-design-interview-an-insiders-guide-alex-xu",
+      "shortTitle": "System Design",
+      "title": "System Design Interview – An Insider's Guide",
+      "author": "Alex Xu",
+      "category": "book",
+      "series": null,
+      "volumeCount": 1,
+      "scaleLabel": "46.8k words · 44.1%",
+      "wordCount": 46840,
+      "hours": 1,
+      "status": "reading",
+      "active": true,
+      "progressPct": 44.1,
+      "rating": null,
+      "lastDate": "2026-12-13",
+      "tone": "amber"
     },
     {
       "id": "a-thousand-splendid-suns-khaled-hosseini",
@@ -163,25 +212,7 @@
       "active": true,
       "progressPct": 3.4,
       "rating": null,
-      "lastDate": "2026-11-22",
-      "tone": "amber"
-    },
-    {
-      "id": "raavan-enemy-of-aryavarta-amish-tripathi",
-      "shortTitle": "Raavan",
-      "title": "Raavan: Enemy of Aryavarta",
-      "author": "Amish Tripathi",
-      "category": "book · ram chandra #3",
-      "series": "Ram Chandra",
-      "volumeCount": 1,
-      "scaleLabel": "95.8k words · 7.4%",
-      "wordCount": 95841,
-      "hours": 0,
-      "status": "reading",
-      "active": true,
-      "progressPct": 7.4,
-      "rating": null,
-      "lastDate": "2026-11-25",
+      "lastDate": "2026-12-20",
       "tone": "amber"
     },
     {
@@ -203,24 +234,6 @@
       "tone": "rust"
     },
     {
-      "id": "system-design-interview-an-insiders-guide-alex-xu",
-      "shortTitle": "System Design",
-      "title": "System Design Interview – An Insider's Guide",
-      "author": "Alex Xu",
-      "category": "book",
-      "series": null,
-      "volumeCount": 1,
-      "scaleLabel": "46.8k words",
-      "wordCount": 46840,
-      "hours": 1,
-      "status": "logged",
-      "active": false,
-      "progressPct": null,
-      "rating": null,
-      "lastDate": "2026-11-01",
-      "tone": "ink"
-    },
-    {
       "id": "designing-data-intensive-applications-the-big-ideas-behind-reliable-scalable-and-maintainable-systems-martin-kleppmann",
       "shortTitle": "DDIA",
       "title": "Designing Data-Intensive Applications",
@@ -239,6 +252,132 @@
       "tone": "ink"
     },
     {
+      "id": "dune",
+      "shortTitle": "Dune",
+      "title": "Dune (7 vols)",
+      "author": "Frank Herbert",
+      "category": "book",
+      "series": "Dune",
+      "volumeCount": 7,
+      "scaleLabel": "7 vols",
+      "wordCount": 887193,
+      "hours": 0,
+      "status": "unread",
+      "active": false,
+      "progressPct": null,
+      "rating": null,
+      "lastDate": null,
+      "tone": "rust"
+    },
+    {
+      "id": "prelude-to-dune",
+      "shortTitle": "Prelude to Dune",
+      "title": "Prelude to Dune (3 vols)",
+      "author": "Brian Herbert",
+      "category": "book",
+      "series": "Prelude to Dune",
+      "volumeCount": 3,
+      "scaleLabel": "3 vols",
+      "wordCount": 599186,
+      "hours": 0,
+      "status": "unread",
+      "active": false,
+      "progressPct": null,
+      "rating": null,
+      "lastDate": null,
+      "tone": "rust"
+    },
+    {
+      "id": "the-great-schools-of-dune",
+      "shortTitle": "The Great Schools of Dune",
+      "title": "The Great Schools of Dune (4 vols)",
+      "author": "Brian Herbert",
+      "category": "book",
+      "series": "The Great Schools of Dune",
+      "volumeCount": 4,
+      "scaleLabel": "4 vols",
+      "wordCount": 501177,
+      "hours": 0,
+      "status": "unread",
+      "active": false,
+      "progressPct": null,
+      "rating": null,
+      "lastDate": null,
+      "tone": "rust"
+    },
+    {
+      "id": "heroes-of-dune",
+      "shortTitle": "Heroes of Dune",
+      "title": "Heroes of Dune (2 vols)",
+      "author": "Brian Herbert",
+      "category": "book",
+      "series": "Heroes of Dune",
+      "volumeCount": 2,
+      "scaleLabel": "2 vols",
+      "wordCount": 296174,
+      "hours": 0,
+      "status": "unread",
+      "active": false,
+      "progressPct": null,
+      "rating": null,
+      "lastDate": null,
+      "tone": "rust"
+    },
+    {
+      "id": "dune-universe-chronological",
+      "shortTitle": "Dune Universe (Chronological)",
+      "title": "Dune Universe (Chronological) (3 vols)",
+      "author": "Brian Herbert",
+      "category": "book",
+      "series": "Dune Universe (Chronological)",
+      "volumeCount": 3,
+      "scaleLabel": "3 vols",
+      "wordCount": 236395,
+      "hours": 0,
+      "status": "unread",
+      "active": false,
+      "progressPct": null,
+      "rating": null,
+      "lastDate": null,
+      "tone": "rust"
+    },
+    {
+      "id": "eye-frank-herbert",
+      "shortTitle": "Eye",
+      "title": "Eye",
+      "author": "Frank Herbert",
+      "category": "book",
+      "series": null,
+      "volumeCount": 1,
+      "scaleLabel": "96.7k words",
+      "wordCount": 96726,
+      "hours": 0,
+      "status": "unread",
+      "active": false,
+      "progressPct": null,
+      "rating": null,
+      "lastDate": null,
+      "tone": "rust"
+    },
+    {
+      "id": "cliffsnotes-on-herberts-dune-other-works-l-david-allen",
+      "shortTitle": "CliffsNotes on Herbert's D…",
+      "title": "CliffsNotes on Herbert's Dune & Other Works",
+      "author": "L. David Allen",
+      "category": "book",
+      "series": null,
+      "volumeCount": 1,
+      "scaleLabel": "49.5k words",
+      "wordCount": 49538,
+      "hours": 0,
+      "status": "unread",
+      "active": false,
+      "progressPct": null,
+      "rating": null,
+      "lastDate": null,
+      "tone": "rust"
+    },
+    {
       "id": "omniscient-readers-viewpoint-web-novel-volume-1-singnsong",
       "shortTitle": "Omniscient Reader",
       "title": "Omniscient Reader’s Viewpoint, Volume 1",
@@ -255,27 +394,89 @@
       "rating": 4.5,
       "lastDate": "2026-06-08",
       "tone": "slate"
+    },
+    {
+      "id": "the-perks-of-being-a-wallflower-stephen-chbosky",
+      "shortTitle": "The Perks of Being a Wallf…",
+      "title": "The Perks of Being a Wallflower",
+      "author": "Stephen Chbosky",
+      "category": "book",
+      "series": null,
+      "volumeCount": 1,
+      "scaleLabel": "book",
+      "wordCount": null,
+      "hours": 0,
+      "status": "finished",
+      "active": false,
+      "progressPct": null,
+      "rating": 4.5,
+      "lastDate": "2022-09-12",
+      "tone": "rust"
+    },
+    {
+      "id": "ready-player-one-ernest-cline",
+      "shortTitle": "Ready Player One",
+      "title": "Ready Player One",
+      "author": "Ernest Cline",
+      "category": "book · ready player one #1",
+      "series": "Ready Player One",
+      "volumeCount": 1,
+      "scaleLabel": "#1",
+      "wordCount": null,
+      "hours": 0,
+      "status": "finished",
+      "active": false,
+      "progressPct": null,
+      "rating": 3,
+      "lastDate": "2020-10-14",
+      "tone": "rust"
+    },
+    {
+      "id": "the-kite-runner-khaled-hosseini",
+      "shortTitle": "The Kite Runner",
+      "title": "The Kite Runner",
+      "author": "Khaled Hosseini",
+      "category": "book · the kite runner collection #1",
+      "series": "The Kite Runner Collection",
+      "volumeCount": 1,
+      "scaleLabel": "#1",
+      "wordCount": null,
+      "hours": 0,
+      "status": "finished",
+      "active": false,
+      "progressPct": null,
+      "rating": 4,
+      "lastDate": "2020-01-17",
+      "tone": "rust"
+    },
+    {
+      "id": "shiva-trilogy",
+      "shortTitle": "Shiva Trilogy",
+      "title": "Shiva Trilogy (3 vols)",
+      "author": "Amish Tripathi",
+      "category": "book",
+      "series": "Shiva Trilogy",
+      "volumeCount": 3,
+      "scaleLabel": "3 vols",
+      "wordCount": null,
+      "hours": 0,
+      "status": "finished",
+      "active": false,
+      "progressPct": null,
+      "rating": 3.2,
+      "lastDate": "2015-10-21",
+      "tone": "rust"
     }
   ],
   "marginalia": [],
   "days": [
-    {
-      "date": "2025-12-27",
-      "minutes": 13,
-      "sessions": 1,
-      "pages": 0,
-      "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
-      ],
-      "finishedTitles": []
-    },
     {
       "date": "2025-12-28",
       "minutes": 5,
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
       "finishedTitles": []
     },
@@ -285,7 +486,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
       "finishedTitles": []
     },
@@ -295,9 +496,11 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
-      "finishedTitles": []
+      "finishedTitles": [
+        "Lord of Mysteries, Volume 6: Lightseeker"
+      ]
     },
     {
       "date": "2025-12-31",
@@ -305,7 +508,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
       "finishedTitles": []
     },
@@ -315,9 +518,11 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
-      "finishedTitles": []
+      "finishedTitles": [
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
+      ]
     },
     {
       "date": "2026-01-02",
@@ -325,7 +530,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
       "finishedTitles": []
     },
@@ -335,9 +540,11 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
-      "finishedTitles": []
+      "finishedTitles": [
+        "Lord of Mysteries 2: Circle of Inevitability Volume 2: Lightseeker"
+      ]
     },
     {
       "date": "2026-01-04",
@@ -345,7 +552,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
       "finishedTitles": []
     },
@@ -355,7 +562,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
       "finishedTitles": []
     },
@@ -365,7 +572,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
       "finishedTitles": []
     },
@@ -375,7 +582,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
       "finishedTitles": []
     },
@@ -385,7 +592,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
       "finishedTitles": []
     },
@@ -395,7 +602,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
       "finishedTitles": []
     },
@@ -405,7 +612,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
       "finishedTitles": []
     },
@@ -415,7 +622,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
       "finishedTitles": []
     },
@@ -425,7 +632,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
       "finishedTitles": []
     },
@@ -435,7 +642,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
       "finishedTitles": []
     },
@@ -445,7 +652,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
       "finishedTitles": []
     },
@@ -455,7 +662,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
       "finishedTitles": []
     },
@@ -465,7 +672,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
       "finishedTitles": []
     },
@@ -475,7 +682,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
       "finishedTitles": []
     },
@@ -485,7 +692,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
       "finishedTitles": []
     },
@@ -495,7 +702,7 @@
       "sessions": 2,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
       "finishedTitles": []
     },
@@ -505,9 +712,11 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
-      "finishedTitles": []
+      "finishedTitles": [
+        "Lord of Mysteries, Volume 7: The Hanged Man"
+      ]
     },
     {
       "date": "2026-01-21",
@@ -515,7 +724,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
       "finishedTitles": []
     },
@@ -525,7 +734,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
       "finishedTitles": []
     },
@@ -535,7 +744,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
       "finishedTitles": []
     },
@@ -545,7 +754,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
       "finishedTitles": []
     },
@@ -555,7 +764,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
       "finishedTitles": []
     },
@@ -565,7 +774,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
       "finishedTitles": []
     },
@@ -575,7 +784,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
       "finishedTitles": []
     },
@@ -585,7 +794,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
       "finishedTitles": []
     },
@@ -595,9 +804,11 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
-      "finishedTitles": []
+      "finishedTitles": [
+        "Lord of Mysteries, Volume 8: Fool"
+      ]
     },
     {
       "date": "2026-01-31",
@@ -605,7 +816,7 @@
       "sessions": 2,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
       "finishedTitles": []
     },
@@ -615,7 +826,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
       "finishedTitles": []
     },
@@ -625,7 +836,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
       "finishedTitles": []
     },
@@ -635,7 +846,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
       "finishedTitles": []
     },
@@ -645,7 +856,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
       "finishedTitles": []
     },
@@ -655,7 +866,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
       "finishedTitles": []
     },
@@ -665,7 +876,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
       "finishedTitles": []
     },
@@ -675,7 +886,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
       "finishedTitles": []
     },
@@ -685,7 +896,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
       "finishedTitles": []
     },
@@ -695,7 +906,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
       "finishedTitles": []
     },
@@ -705,7 +916,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
       "finishedTitles": []
     },
@@ -715,7 +926,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
       "finishedTitles": []
     },
@@ -725,7 +936,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
       "finishedTitles": []
     },
@@ -735,7 +946,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
       "finishedTitles": []
     },
@@ -745,7 +956,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
       "finishedTitles": []
     },
@@ -755,7 +966,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
       "finishedTitles": []
     },
@@ -765,7 +976,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
       "finishedTitles": []
     },
@@ -775,7 +986,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
       "finishedTitles": []
     },
@@ -785,7 +996,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
       "finishedTitles": []
     },
@@ -795,7 +1006,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
       "finishedTitles": []
     },
@@ -805,7 +1016,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
       "finishedTitles": []
     },
@@ -815,7 +1026,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
       "finishedTitles": []
     },
@@ -825,9 +1036,11 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
-      "finishedTitles": []
+      "finishedTitles": [
+        "Lord of Mysteries 2: Circle of Inevitability Volume 3: Conspirer"
+      ]
     },
     {
       "date": "2026-02-24",
@@ -835,7 +1048,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
       "finishedTitles": []
     },
@@ -845,7 +1058,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
       "finishedTitles": []
     },
@@ -855,7 +1068,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
       "finishedTitles": []
     },
@@ -865,7 +1078,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
       "finishedTitles": []
     },
@@ -875,7 +1088,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
       "finishedTitles": []
     },
@@ -885,10 +1098,12 @@
       "sessions": 3,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1",
-        "Lord of Mysteries (Webnovel), Volume 3: Traveler"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare",
+        "Lord of Mysteries, Volume 3: Traveler"
       ],
-      "finishedTitles": []
+      "finishedTitles": [
+        "Lord of Mysteries 2: Circle of Inevitability Volume 4: Sinner"
+      ]
     },
     {
       "date": "2026-03-02",
@@ -896,7 +1111,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
       "finishedTitles": []
     },
@@ -906,7 +1121,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
       "finishedTitles": []
     },
@@ -916,7 +1131,7 @@
       "sessions": 3,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1",
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare",
         "Throne of Magical Arcana"
       ],
       "finishedTitles": []
@@ -927,7 +1142,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
       "finishedTitles": []
     },
@@ -937,7 +1152,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
       "finishedTitles": []
     },
@@ -947,7 +1162,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
       "finishedTitles": []
     },
@@ -957,7 +1172,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
       "finishedTitles": []
     },
@@ -967,7 +1182,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
       "finishedTitles": []
     },
@@ -977,7 +1192,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
       "finishedTitles": []
     },
@@ -987,7 +1202,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
       "finishedTitles": []
     },
@@ -997,7 +1212,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
       "finishedTitles": []
     },
@@ -1007,7 +1222,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
       "finishedTitles": []
     },
@@ -1017,7 +1232,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
       "finishedTitles": []
     },
@@ -1027,7 +1242,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
       "finishedTitles": []
     },
@@ -1037,7 +1252,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
       "finishedTitles": []
     },
@@ -1047,7 +1262,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
       "finishedTitles": []
     },
@@ -1057,7 +1272,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
       "finishedTitles": []
     },
@@ -1067,7 +1282,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
       "finishedTitles": []
     },
@@ -1077,7 +1292,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
       "finishedTitles": []
     },
@@ -1087,7 +1302,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
       "finishedTitles": []
     },
@@ -1097,7 +1312,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
       "finishedTitles": []
     },
@@ -1107,7 +1322,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
       "finishedTitles": []
     },
@@ -1117,7 +1332,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
       "finishedTitles": []
     },
@@ -1127,9 +1342,11 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
-      "finishedTitles": []
+      "finishedTitles": [
+        "Lord of Mysteries 2: Circle of Inevitability Volume 5: Demoness"
+      ]
     },
     {
       "date": "2026-03-27",
@@ -1137,7 +1354,7 @@
       "sessions": 2,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1",
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare",
         "Project Hail Mary"
       ],
       "finishedTitles": []
@@ -1179,7 +1396,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries (Webnovel), Volume 3: Traveler"
+        "Lord of Mysteries, Volume 3: Traveler"
       ],
       "finishedTitles": []
     },
@@ -1189,7 +1406,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries (Webnovel), Volume 3: Traveler"
+        "Lord of Mysteries, Volume 3: Traveler"
       ],
       "finishedTitles": []
     },
@@ -1199,7 +1416,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries (Webnovel), Volume 3: Traveler"
+        "Lord of Mysteries, Volume 3: Traveler"
       ],
       "finishedTitles": []
     },
@@ -1209,7 +1426,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries (Webnovel), Volume 3: Traveler"
+        "Lord of Mysteries, Volume 3: Traveler"
       ],
       "finishedTitles": []
     },
@@ -1219,9 +1436,11 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries (Webnovel), Volume 3: Traveler"
+        "Lord of Mysteries, Volume 3: Traveler"
       ],
-      "finishedTitles": []
+      "finishedTitles": [
+        "Lord of Mysteries 2: Circle of Inevitability Volume 6: Dreamweaver"
+      ]
     },
     {
       "date": "2026-04-09",
@@ -1229,7 +1448,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries (Webnovel), Volume 3: Traveler"
+        "Lord of Mysteries, Volume 3: Traveler"
       ],
       "finishedTitles": []
     },
@@ -1239,12 +1458,10 @@
       "sessions": 2,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries (Webnovel), Volume 3: Traveler",
-        "Lord of Mysteries, Vol. 4"
+        "Lord of Mysteries, Volume 3: Traveler",
+        "Lord of Mysteries, Volume 4: Undying"
       ],
-      "finishedTitles": [
-        "Lord of Mysteries (Webnovel), Volume 3: Traveler"
-      ]
+      "finishedTitles": []
     },
     {
       "date": "2026-04-11",
@@ -1252,9 +1469,11 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries, Vol. 4"
+        "Lord of Mysteries, Volume 4: Undying"
       ],
-      "finishedTitles": []
+      "finishedTitles": [
+        "Lord of Mysteries 2: Circle of Inevitability Volume 7: Second Law"
+      ]
     },
     {
       "date": "2026-04-12",
@@ -1262,7 +1481,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries, Vol. 4"
+        "Lord of Mysteries, Volume 4: Undying"
       ],
       "finishedTitles": []
     },
@@ -1272,7 +1491,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries, Vol. 4"
+        "Lord of Mysteries, Volume 4: Undying"
       ],
       "finishedTitles": []
     },
@@ -1282,7 +1501,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries, Vol. 4"
+        "Lord of Mysteries, Volume 4: Undying"
       ],
       "finishedTitles": []
     },
@@ -1292,8 +1511,8 @@
       "sessions": 2,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries, Vol. 5",
-        "Lord of Mysteries, Vol. 4"
+        "Lord of Mysteries, Volume 5: Red Priest",
+        "Lord of Mysteries, Volume 4: Undying"
       ],
       "finishedTitles": []
     },
@@ -1303,7 +1522,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries, Vol. 5"
+        "Lord of Mysteries, Volume 5: Red Priest"
       ],
       "finishedTitles": []
     },
@@ -1313,7 +1532,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries, Vol. 5"
+        "Lord of Mysteries, Volume 5: Red Priest"
       ],
       "finishedTitles": []
     },
@@ -1323,7 +1542,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries, Vol. 5"
+        "Lord of Mysteries, Volume 5: Red Priest"
       ],
       "finishedTitles": []
     },
@@ -1333,12 +1552,10 @@
       "sessions": 2,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries, Vol. 5",
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
+        "Lord of Mysteries, Volume 5: Red Priest",
+        "Lord of Mysteries 2: Circle of Inevitability Volume 1: Nightmare"
       ],
-      "finishedTitles": [
-        "Lord of Mysteries 2: Circle of Inevitability Volume 1"
-      ]
+      "finishedTitles": []
     },
     {
       "date": "2026-04-20",
@@ -1346,8 +1563,8 @@
       "sessions": 2,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries Volume 6: Lightseeker",
-        "Lord of Mysteries, Vol. 5"
+        "Lord of Mysteries, Volume 6: Lightseeker",
+        "Lord of Mysteries, Volume 5: Red Priest"
       ],
       "finishedTitles": []
     },
@@ -1357,9 +1574,11 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries Volume 6: Lightseeker"
+        "Lord of Mysteries, Volume 6: Lightseeker"
       ],
-      "finishedTitles": []
+      "finishedTitles": [
+        "Lord of Mysteries 2: Circle of Inevitability Volume 8: Eternal Aeon"
+      ]
     },
     {
       "date": "2026-04-22",
@@ -1367,7 +1586,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries Volume 6: Lightseeker"
+        "Lord of Mysteries, Volume 6: Lightseeker"
       ],
       "finishedTitles": []
     },
@@ -1377,7 +1596,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries Volume 6: Lightseeker"
+        "Lord of Mysteries, Volume 6: Lightseeker"
       ],
       "finishedTitles": []
     },
@@ -1387,7 +1606,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries Volume 6: Lightseeker"
+        "Lord of Mysteries, Volume 6: Lightseeker"
       ],
       "finishedTitles": []
     },
@@ -1397,12 +1616,10 @@
       "sessions": 2,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries Volume 7: The Hanged Man",
-        "Lord of Mysteries Volume 6: Lightseeker"
+        "Lord of Mysteries, Volume 7: The Hanged Man",
+        "Lord of Mysteries, Volume 6: Lightseeker"
       ],
-      "finishedTitles": [
-        "Lord of Mysteries Volume 6: Lightseeker"
-      ]
+      "finishedTitles": []
     },
     {
       "date": "2026-04-26",
@@ -1410,7 +1627,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries Volume 7: The Hanged Man"
+        "Lord of Mysteries, Volume 7: The Hanged Man"
       ],
       "finishedTitles": []
     },
@@ -1420,7 +1637,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries Volume 7: The Hanged Man"
+        "Lord of Mysteries, Volume 7: The Hanged Man"
       ],
       "finishedTitles": []
     },
@@ -1430,7 +1647,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries Volume 7: The Hanged Man"
+        "Lord of Mysteries, Volume 7: The Hanged Man"
       ],
       "finishedTitles": []
     },
@@ -1440,12 +1657,10 @@
       "sessions": 2,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries Volume 8: Fool",
-        "Lord of Mysteries Volume 7: The Hanged Man"
+        "Lord of Mysteries, Volume 8: Fool",
+        "Lord of Mysteries, Volume 7: The Hanged Man"
       ],
-      "finishedTitles": [
-        "Lord of Mysteries Volume 7: The Hanged Man"
-      ]
+      "finishedTitles": []
     },
     {
       "date": "2026-04-30",
@@ -1453,7 +1668,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries Volume 8: Fool"
+        "Lord of Mysteries, Volume 8: Fool"
       ],
       "finishedTitles": []
     },
@@ -1463,7 +1678,7 @@
       "sessions": 1,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries Volume 8: Fool"
+        "Lord of Mysteries, Volume 8: Fool"
       ],
       "finishedTitles": []
     },
@@ -1473,12 +1688,10 @@
       "sessions": 2,
       "pages": 0,
       "titles": [
-        "Lord of Mysteries Volume 8: Fool",
+        "Lord of Mysteries, Volume 8: Fool",
         "Lord of Mysteries: Side Stories"
       ],
-      "finishedTitles": [
-        "Lord of Mysteries Volume 8: Fool"
-      ]
+      "finishedTitles": []
     },
     {
       "date": "2026-05-03",
@@ -2812,6 +3025,203 @@
       "finishedTitles": [
         "Sita: Warrior of Mithila"
       ]
+    },
+    {
+      "date": "2026-11-28",
+      "minutes": 1,
+      "sessions": 1,
+      "pages": 0,
+      "titles": [
+        "Raavan: Enemy of Aryavarta"
+      ],
+      "finishedTitles": []
+    },
+    {
+      "date": "2026-11-29",
+      "minutes": 32,
+      "sessions": 9,
+      "pages": 41,
+      "titles": [
+        "Raavan: Enemy of Aryavarta"
+      ],
+      "finishedTitles": []
+    },
+    {
+      "date": "2026-11-30",
+      "minutes": 18,
+      "sessions": 6,
+      "pages": 20,
+      "titles": [
+        "Raavan: Enemy of Aryavarta"
+      ],
+      "finishedTitles": []
+    },
+    {
+      "date": "2026-12-01",
+      "minutes": 6,
+      "sessions": 5,
+      "pages": 2,
+      "titles": [
+        "Raavan: Enemy of Aryavarta"
+      ],
+      "finishedTitles": []
+    },
+    {
+      "date": "2026-12-02",
+      "minutes": 29,
+      "sessions": 7,
+      "pages": 30,
+      "titles": [
+        "Raavan: Enemy of Aryavarta"
+      ],
+      "finishedTitles": []
+    },
+    {
+      "date": "2026-12-03",
+      "minutes": 2,
+      "sessions": 1,
+      "pages": 4,
+      "titles": [
+        "Raavan: Enemy of Aryavarta"
+      ],
+      "finishedTitles": []
+    },
+    {
+      "date": "2026-12-04",
+      "minutes": 66,
+      "sessions": 19,
+      "pages": 74,
+      "titles": [
+        "Raavan: Enemy of Aryavarta"
+      ],
+      "finishedTitles": []
+    },
+    {
+      "date": "2026-12-05",
+      "minutes": 38,
+      "sessions": 9,
+      "pages": 40,
+      "titles": [
+        "Raavan: Enemy of Aryavarta"
+      ],
+      "finishedTitles": []
+    },
+    {
+      "date": "2026-12-06",
+      "minutes": 70,
+      "sessions": 15,
+      "pages": 63,
+      "titles": [
+        "Raavan: Enemy of Aryavarta"
+      ],
+      "finishedTitles": []
+    },
+    {
+      "date": "2026-12-07",
+      "minutes": 68,
+      "sessions": 9,
+      "pages": 70,
+      "titles": [
+        "Raavan: Enemy of Aryavarta",
+        "War of Lanka"
+      ],
+      "finishedTitles": [
+        "Raavan: Enemy of Aryavarta"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "minutes": 166,
+      "sessions": 15,
+      "pages": 180,
+      "titles": [
+        "War of Lanka"
+      ],
+      "finishedTitles": []
+    },
+    {
+      "date": "2026-12-09",
+      "minutes": 115,
+      "sessions": 17,
+      "pages": 141,
+      "titles": [
+        "War of Lanka"
+      ],
+      "finishedTitles": []
+    },
+    {
+      "date": "2026-12-10",
+      "minutes": 8,
+      "sessions": 1,
+      "pages": 9,
+      "titles": [
+        "War of Lanka"
+      ],
+      "finishedTitles": []
+    },
+    {
+      "date": "2026-12-11",
+      "minutes": 77,
+      "sessions": 28,
+      "pages": 75,
+      "titles": [
+        "War of Lanka"
+      ],
+      "finishedTitles": [
+        "War of Lanka"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "minutes": 4,
+      "sessions": 1,
+      "pages": 0,
+      "titles": [
+        "System Design Interview – An Insider's Guide"
+      ],
+      "finishedTitles": []
+    },
+    {
+      "date": "2026-12-20",
+      "minutes": 236,
+      "sessions": 19,
+      "pages": 22,
+      "titles": [
+        "Dune",
+        "A Thousand Splendid Suns",
+        "War of Lanka"
+      ],
+      "finishedTitles": []
+    },
+    {
+      "date": "2026-12-21",
+      "minutes": 11,
+      "sessions": 13,
+      "pages": 14,
+      "titles": [
+        "Dune"
+      ],
+      "finishedTitles": []
+    },
+    {
+      "date": "2026-12-24",
+      "minutes": 5,
+      "sessions": 4,
+      "pages": 3,
+      "titles": [
+        "Dune"
+      ],
+      "finishedTitles": []
+    },
+    {
+      "date": "2026-12-25",
+      "minutes": 2,
+      "sessions": 3,
+      "pages": 1,
+      "titles": [
+        "Dune"
+      ],
+      "finishedTitles": []
     }
   ]
 }

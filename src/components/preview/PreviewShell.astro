@@ -12,7 +12,8 @@ interface Props {
 const { title, fontHref, active, bg = "#101014", fg = "#e6e6e6" } = Astro.props as Props;
 
 const themes = [
-  { key: "terminal", num: "01", label: "terminal" },
+  { key: "rewind", num: "↺", label: "year rewind" },
+  { key: "terminal", num: "01", label: "terminal", newRound: true },
   { key: "brutalist", num: "02", label: "brutalist" },
   { key: "blueprint", num: "03", label: "blueprint" },
   { key: "aurora", num: "04", label: "aurora" },
@@ -114,7 +115,12 @@ const themes = [
         themes.map((t) => (
           <>
             {t.newRound && <span class="pv-div" aria-hidden="true" />}
-            <a href={`/preview/${t.key}`} class:list={["pv-item", { on: t.key === active }]}>
+            <a
+              href={`/preview/${t.key}`}
+              class:list={["pv-item", { on: t.key === active }]}
+              aria-label={`${t.num} ${t.label}`}
+              aria-current={t.key === active ? "page" : undefined}
+            >
               <b>{t.num}</b>
               <span class="pv-lbl">{t.label}</span>
               <span class="pv-tip">{t.label}</span>

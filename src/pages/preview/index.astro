@@ -408,6 +408,16 @@ const rounds = [
       <p class="note">Nothing on the live site has changed. These live at <code>/preview/*</code> and are marked <code>noindex</code>.</p>
     </header>
 
+    <aside class="feature" aria-label="Feature mockup">
+      <div>
+        <p class="eyebrow">Feature preview · Life Off-Screen</p>
+        <h2>Year Rewind <span>2026</span></h2>
+        <p>An annual field report: the things built, pages turned, and lessons worth keeping.</p>
+      </div>
+      <a href="/life/rewind/2026">open the live rewind <span aria-hidden="true">→</span></a>
+      <a href="/preview/rewind">view the mockup <span aria-hidden="true">→</span></a>
+    </aside>
+
     {
       rounds.map((r) => (
         <section class="round">
@@ -528,6 +538,48 @@ const rounds = [
     border: 1px solid var(--line);
     border-radius: 4px;
     padding: 1px 6px;
+  }
+
+  .feature {
+    max-width: 1080px;
+    margin: 0 auto 18px;
+    padding: 22px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    border: 1px solid #4b675d;
+    border-radius: 12px;
+    background: #101b18;
+  }
+  .feature .eyebrow {
+    color: #86b8a4;
+  }
+  .feature h2 {
+    margin: 8px 0 5px;
+    font-size: 1.25rem;
+  }
+  .feature h2 span {
+    color: #86b8a4;
+  }
+  .feature p:last-child {
+    color: #b6b6c6;
+    font-size: 0.9rem;
+  }
+  .feature a {
+    color: #a6dbc5;
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 12px;
+    white-space: nowrap;
+  }
+  .feature a:hover {
+    text-decoration: underline;
+  }
+  @media (max-width: 540px) {
+    .feature {
+      align-items: flex-start;
+      flex-direction: column;
+    }
   }
 
   .cards {
